@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    gap: 10px;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #9bd8af;
+    color: #2c3e50;
+    display: grid;
+}
+header, nav, footer{
+    border: 2px solid #1c3d22;
+    border-radius: 8px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto repeat(3, 300px) auto; 
+}
+header{
+    grid-area: 1 / 1 / 2 / 5;
+}
+nav{
+    grid-area: 2 / 1 / 3 / 5;
+}
+footer{ 
+    grid-area: 6 / 1 / 7 / 5;
+}
+header{
+    padding: 25px;
+    background-color: #e2ede4;
+    text-align: center;
+}
+header h1{
+    color: #1c3d22;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+header p{
+    color: #556b2f;
+}
+nav{
+    height: 55px;
+    background-color: #2a5235;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+a:hover{
+    color: #2a5235;
+    background-color: #ffffff;
+}
+.catalogo{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 25px;
+    margin-left: 25px;
+}
+.i1{
+    grid-area: 3 / 1 / 4 / 2;
+}
+.i2{
+    grid-area: 3 / 2 / 4 / 3;
+}
+.i3{
+    grid-area: 3 / 3 / 4 / 4;
+}
+.i4{
+    grid-area: 3 / 4 / 4 / 5;
+}
+.i5{
+    grid-area: 4 / 1 / 5 / 2;
+}
+.i6{
+    grid-area: 4 / 2 / 5 / 3;
+}
+.i7{
+    grid-area: 4 / 3 / 5 / 4;
+}
+.i8{
+    grid-area: 4 / 4 / 5 / 5;
+}
+.i9{
+    grid-area: 5 / 1 / 6 / 2;
+}
+.i10{
+    grid-area: 5 / 2 / 6 / 3;
+}
+.i11{
+    grid-area: 5 / 3 / 6 / 4;
+}
+.i12{
+    grid-area: 5 / 4 / 6 / 5;
+}
+.item_raridade{
+    background-color: #ffffff;
+    border: 2px solid #1c3d22;
+    border-radius: 8px;
+    padding: 20px;
+    transition: 0.3s;
+}
+.item_raridade:hover{
+    box-shadow: 2px 4px rgb(63, 88, 63);
+}
+.item_raridade h2{
+    color: #2a5235;
+    margin-bottom: 12px;
+}
+.informacao_planta p{
+    line-height: 1.5;
+    margin-bottom: 8px;
+    color: #333;
+}
+.informacao_planta strong{
+    color: #1c3d22;
+}
+footer{
+    padding: 20px;
+    background-color: #e2ede4;
+    text-align: center;
+    color: #556b2f;
+    margin-top: 50px;
+}
+.container_footer p{
+    font-weight: 500;
+    margin-bottom: 4px;
+}
